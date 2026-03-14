@@ -1,0 +1,100 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "Hi",
+                "Hey",
+                "How are you?",
+                "Hello"
+            ],
+            "responses": [
+                "Hello!",
+                "Hi there!"
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "Bye",
+                "Goodbye"
+            ],
+            "responses": [
+                "Bye!",
+                "See you!"
+            ]
+        },
+        {
+            "tag": "weather",
+            "patterns": [
+                "What's the weather?",
+                "Is it raining?",
+                "How's the weather today?"
+            ],
+            "responses": [
+                "It's sunny in Coimbatore today!",
+                "Check a weather app for live updates."
+            ]
+        },
+        {
+            "tag": "time",
+            "patterns": [
+                "What time is it?",
+                "What\u2019s the time?",
+                "Tell me the time"
+            ],
+            "responses": [
+                "It's around evening now (6 PM IST).",
+                "Time flies when chatting!"
+            ]
+        },
+        {
+            "tag": "about_you",
+            "patterns": [
+                "Where are you from?",
+                "How old are you?",
+                "Your location?"
+            ],
+            "responses": [
+                "I'm from the cloud!",
+                "Age: Timeless AI."
+            ]
+        },
+        {
+            "tag": "coding",
+            "patterns": [
+                "Help with Python",
+                "CSS issue",
+                "HTML code",
+                "Web development"
+            ],
+            "responses": [
+                "Try Stack Overflow!",
+                "Check MDN for CSS/HTML.",
+                "What's the error?"
+            ]
+        },
+        {
+            "tag": "food",
+            "patterns": [
+                "Recommend food",
+                "What to eat",
+                "Tamil Nadu food"
+            ],
+            "responses": [
+                "Try idli-sambar!",
+                "Dosa from Coimbatore stalls."
+            ]
+        },
+        {
+            "tag": "fallback",
+            "patterns": [
+                "Anything else"
+            ],
+            "responses": [
+                "Interesting! Tell me more.",
+                "Not sure, ask something else."
+            ]
+        }
+    ]
+}
